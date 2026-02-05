@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Библиотека</title>
+    <style>
+        body, html {
+            margin: 0; padding: 0;
+            font-family: 'Georgia', serif;
+            height: 100%;
+            overflow-x: hidden;
+        }
+        .library-container {
+            position: relative;
+            background: url('pictures/pexels-repuding-12064.jpg') no-repeat center center/cover;
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 0;
+        }
+        .title {
+            position: relative;
+            z-index: 1;
+            font-size: 28px;
+            color: #fff;
+            margin-bottom: 25px;
+            text-shadow: 2px 2px 8px #000;
+        }
+        .cards-container {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            gap: 25px;
+            flex-wrap: nowrap;
+            justify-content: center;
+        }
+        .card {
+            width: 260px;
+            background: linear-gradient(to bottom, #8b5e3c, #5c3b1e);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+            position: relative;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .article-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+        .lock-icon {
+            width: 40px;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 2;
+        }
+        .card-content {
+            padding: 15px;
+            color: #fff;
+            font-size: 16px;
+        }
+        .score-container {
+            position: relative;
+            z-index: 1;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: 900;
+            color: #fff;
+            text-shadow: 1px 1px 4px #000;
+            text-align: center;
+            width: 100%;
+        }
+        #modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(3px);
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        #modal-content {
+            background: #5c3317;
+            border-radius: 12px;
+            padding: 25px;
+            width: 450px;
+            max-width: 90vw;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 0 20px #7a5b33cc;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            position: relative;
+            text-align: center;
+        }
+        #modal img.modal-image {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+        #modal-close {
+            position: absolute;
+            top: 12px;
+            right: 15px;
+            font-size: 32px;
+            color: #b4996a;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            user-select: none;
+            font-weight: 900;
+            transition: color 0.3s ease;
+        }
+        #modal-close:hover {
+            color: #f0e6c8;
+        }
+        .dialogue {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        .avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 6px rgba(0,0,0,0.4);
+            flex-shrink: 0;
+            background-color: #f3e9dc;
+        }
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .speech-bubble {
+            background: #735643;
+            border-radius: 12px;
+            padding: 12px 18px;
+            font-size: 16px;
+            box-shadow: 0 0 8px rgba(207, 161, 120, 0.67);
+            max-width: 250px;
+            color: #fff;
+        }
+        .main-button {
+            padding: 15px 30px;
+            background: linear-gradient(145deg, #8b5e3c, #5d3a1a);
+            border: 3px solid #6b4c2b;
+            border-radius: 50px;
+            box-shadow:
+                    0 0 12px #7a5b33cc,
+                    inset 0 -3px 6px #3d2f1b;
+            font-weight: 900;
+            font-size: 16px;
+            color: #f5e1c0;
+            cursor: pointer;
+            text-transform: uppercase;
+            user-select: none;
+            transition: transform 0.2s ease, box-shadow 0.3s ease;
+        }
+        .main-button:hover:not(:disabled) {
+            transform: scale(1.1);
+            box-shadow:
+                    0 0 20px #b4996acc,
+                    inset 0 -5px 10px #8b6e3f;
+        }
+        .main-button:disabled {
+            opacity: 0.5;
+            cursor: default;
+            box-shadow: none;
+        }
+        body.modal-open {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+
+<div id="modal">
+    <div id="modal-content">
+        <button id="modal-close" aria-label="Close modal">&times;</button>
+        <img src="pictures/modalbiblioteka.PNG" alt="Modal Image" class="modal-image" />
+        <div class="dialogue">
+            <div class="avatar">
+                <img src="pictures/Novinarka.png" alt="Новинарка" />
+            </div>
+            <div class="speech-bubble">👋 Здраво! Добредојде во библиотеката. Јас сум библиотекарка и тука сум да ти помогнам.</div>
+        </div>
+        <div class="dialogue" style="justify-content: flex-end; margin-top: 10px;">
+            <div class="speech-bubble" id="user-bubble" style="background:#6b4c2a;">👋 Здраво и тебе!</div>
+            <div class="avatar" id="avatar-container"></div>
+        </div>
+        <button id="start-button" class="main-button" disabled>СТАРТ</button>
+    </div>
+</div>
+
+<div class="library-container">
+    <div class="overlay"></div>
+    <h3 class="title">Библиотека</h3>
+    <div class="cards-container">
+        <div class="card" onclick="window.location.href='StatijaPrva.html';">
+            <img src="pictures/article1.jpg" alt="Article 1" class="article-img" />
+            <div class="card-content">
+                <p>"Новиот парк во центарот на градот ќе го подобри квалитетот на воздухот и ќе ја зголеми зелената површина" - Градски глас</p>
+            </div>
+        </div>
+        <div class="card" onclick="window.location.href='StatijaVtora.html';">
+            <img src="pictures/article2.webp" alt="Article 2" class="article-img" />
+            <div class="card-content">
+                <p>Биолуминисцентни дрвја засадени во Скопје, револуција во урбаното осветлување? - Урбан весник</p>
+            </div>
+        </div>
+        <div class="card" onclick="window.location.href='StatijaTreta.html';">
+            <img src="pictures/Screenshot%202025-06-07%20165619.png" alt="Article 3" class="article-img" />
+            <div class="card-content">
+                <p>Истражување тврди: Сончогледовото масло може да предизвика зависност слична на шеќер - Натура МК</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="score-container">
+        <p>Score: <span id="score-display">0</span> / 36.67</p>
+    </div>
+</div>
+
+<script>
+    // Avatar logic
+    const gender = sessionStorage.getItem('selectedGender');
+    const avatarContainer = document.getElementById('avatar-container');
+    if (gender === 'female') {
+        avatarContainer.innerHTML = '<img src="pictures/female.png" alt="Женски аватар" />';
+    } else if (gender === 'male') {
+        avatarContainer.innerHTML = '<img src="pictures/male.png" alt="Машки аватар" />';
+    } else {
+        avatarContainer.innerHTML = '<img src="pictures/default.png" alt="Стандардна слика" />';
+    }
+
+    // Score logic
+    const score = parseFloat(sessionStorage.getItem('score')) || 0;
+    const score1 = parseFloat(sessionStorage.getItem('scorevtora')) || 0;
+    const score2 = parseFloat(sessionStorage.getItem('scoretreta')) || 0;
+    const totalScore = score + score1 + score2;
+    document.getElementById('score-display').textContent = totalScore.toFixed(2);
+
+    // Modal logic
+    const modal = document.getElementById('modal');
+    const modalClose = document.getElementById('modal-close');
+    const startButton = document.getElementById('start-button');
+
+    function openModal() {
+        modal.style.display = 'flex';
+        document.body.classList.add('modal-open');
+    }
+    function closeModal() {
+        modal.style.display = 'none';
+        document.body.classList.remove('modal-open');
+    }
+
+    window.addEventListener('load', () => {
+        openModal();
+        setTimeout(() => {
+            startButton.disabled = false;
+        }, 1500);
+    });
+
+    modalClose.onclick = closeModal;
+    startButton.onclick = closeModal;
+</script>
+
+</body>
+</html>
