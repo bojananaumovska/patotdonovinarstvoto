@@ -1,63 +1,63 @@
 # patotdonovinarstvoto
-Path to Journalism
+# PATH TO JOURNALISM
 
-Interactive educational adventure game putting the player in the role of a young journalist. The player learns to distinguish facts from opinions, true from false information, and safe from risky content through three interactive levels.
+**Interactive Educational Adventure Game**  
+Step into the shoes of a young journalist and learn to distinguish **facts from opinions**, **true from false information**, and **safe from risky content** across **three engaging levels**.
 
-🎯 Mission: To develop critical thinking and media literacy among young people through realistic scenarios and interactive challenges.
+---
 
-Hashtags
+## 🎯 MISSION
+Develop **critical thinking** and **media literacy** among young people through **realistic scenarios** and **interactive challenges**.
 
-#TellThePathToJournalism | #3LevelsToTruth | #FromStudentToJournalist
+---
 
-Technologies & Development Environment
+## 🗂️ GAME LEVELS
 
-IDE: WebStorm (JetBrains) – smart code editing, autocomplete, syntax checking, real-time error analysis.
+### 1️⃣ MARKET
+- Identify **safe vs risky terms**  
+- Challenge: **Fact or Opinion**  
+- Bonus: **Create a strong password**  
 
-HTML – page structure, text, buttons, images, interactive modals, and navigation.
+### 2️⃣ GALLERY
+- Spot **real vs AI-generated images**  
+- Learn **critical observation skills**  
+- Guidance from the in-game **photography expert**  
 
-CSS – styling, animations, transitions; retro brown-inspired aesthetic for engaging UX.
+### 3️⃣ LIBRARY
+- Apply **all learned skills**  
+- Detect **fake articles**, **opinions**, and **unsafe terms**  
+- Test **fast decision-making under time pressure**  
 
-JavaScript – game logic, score calculation, level transitions, modal control, answer validation, level locking/unlocking.
+> After each level, track your **score** and **progress** on the game map.
 
-Session Storage – tracks player progress and enables dynamic interaction without server-side logic.
+---
 
-This approach allows a connected, interactive experience with minimal technical requirements for the user.
+## 🛠️ TECHNOLOGIES & ENVIRONMENT
 
-Game Levels
-1️⃣ Market
+![WebStorm](https://img.shields.io/badge/WebStorm-jetbrains-blue?style=for-the-badge&logo=webstorm)
+![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
 
-Distinguish safe vs risky terms.
+- **IDE:** WebStorm – smart code editing, autocomplete, real-time error analysis  
+- **HTML:** Page structure, text, buttons, images, modals, navigation  
+- **CSS:** Styling, animations, transitions; retro brown-inspired aesthetic  
+- **JavaScript:** Game logic, score calculation, level transitions, answer validation, modals  
+- **Session Storage:** Tracks player progress **without server-side logic**
 
-Challenge: Fact or Opinion.
+> Minimal technical requirements for smooth interactive gameplay.
 
-Create a strong password.
+---
 
-2️⃣ Gallery
+## 🎬 DEMO
+Watch the gameplay demo:  
+[![Path to Journalism Demo](https://img.youtube.com/vi/KKCKVEL1Zn8/0.jpg)](https://www.youtube.com/watch?v=KKCKVEL1Zn8)
 
-Identify real vs AI-generated images.
+---
 
-Develop critical observation skills.
-
-Guidance from the in-game photography expert.
-
-3️⃣ Library
-
-Culmination of all learned skills.
-
-Detect fake articles, opinions, and unsafe terms.
-
-Fast decision-making under time pressure.
-
-After completing each level, the player can track their score and progress on the game map.
-
-Demo Video
-https://www.youtube.com/watch?v=KKCKVEL1Zn8
-
-How to Run Locally
-
+## HOW TO RUN LOCALLY
 Clone the repository:
-Open in WebStorm or any browser.
-
-Open index.html to start the game.
-
-The game uses Session Storage to keep data between pages without a server.
+```bash
+git clone https://github.com/bojananaumovska/patotdonovinarstvoto.git
+```
+Open the project folder in your preferred IDE and run it locally.
