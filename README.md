@@ -32,6 +32,15 @@ Develop **critical thinking** and **media literacy** among young people through 
 
 ---
 
+## 🖼️ Screenshots
+
+Here are some highlights from **Path to Journalism**:
+
+| Homepage | Gallery | Library | Article 2 | Article 3 |
+|----------|---------|---------|-----------|-----------|
+| ![Homepage](Screenshots/Homepage.png) | ![Gallery](Screenshots/Gallery.png) | ![Library](Screenshots/Library.png) | ![Article 2](Screenshots/Article2.png) | ![Article 3](Screenshots/Article3.png) |
+
+---
 ## 🛠️ TECHNOLOGIES & ENVIRONMENT
 
 ![WebStorm](https://img.shields.io/badge/WebStorm-jetbrains-blue?style=for-the-badge&logo=webstorm)
@@ -44,8 +53,6 @@ Develop **critical thinking** and **media literacy** among young people through 
 - **CSS:** Styling, animations, transitions; retro brown-inspired aesthetic  
 - **JavaScript:** Game logic, score calculation, level transitions, answer validation, modals  
 - **Session Storage:** Tracks player progress **without server-side logic**
-
-> Minimal technical requirements for smooth interactive gameplay.
 
 ---
 
