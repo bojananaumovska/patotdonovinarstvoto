@@ -11,7 +11,7 @@
             height: 100%;
             width: 100%;
             font-family: 'Georgia', serif;
-            background: url('pictures/gallery.webp') no-repeat center center fixed;
+            background: url('../images/gallery.webp') no-repeat center center fixed;
             background-size: cover;
             color: #fff;
             overflow: hidden;
@@ -150,7 +150,7 @@
 </div>
 <div class="image-container" id="mainContent">
     <div class="image-frame" id="imageFrame">
-        <img id="currentImage" src="picture1.jpg" alt="Слика 1">
+        <img id="currentImage" src="../images/picture1.jpg" alt="Слика 1">
     </div>
     <div class="buttons" id="buttonGroup">
         <button class="answer-button" onclick="checkAnswer('REAL')">Вистинска</button>
@@ -161,23 +161,23 @@
 </div>
 <div class="help-box" onclick="toggleHint()" onmouseleave="hideHelpHint()">
     <div class="avatar">
-        <img src="pictures/galerijamen.png" alt="Аватар" />
+        <img src="../images/galerijamen.png" alt="Аватар" />
     </div>
     <div class="help-text">Кликни за помош 🔍</div>
     <div id="helpHintBox"></div>
 </div>
 <script>
     const images = [
-        { src: 'pictures/picture1.JPG', answer: 'FAKE', hint: 'Дали очите изгледаат природно?', points: 2.1 },
-        { src: 'pictures/picture2.jpg', answer: 'REAL', hint: 'Обрати внимание на природните сенки и детали!', points: 2.1 },
-        { src: 'pictures/picture3.png', answer: 'FAKE', hint: 'Погледни ја врвката од дуксерот на девојката.', points: 2.1 },
-        { src: 'pictures/picture4.jpg', answer: 'REAL', hint: 'Дали сликата содржи детали? Со кој тип на фотографија се асоцираше оваа карактеристика?', points: 2.1 },
-        { src: 'pictures/picture5.png', answer: 'FAKE', hint: 'Погледнете ги ракавиците на вработената, дали тие целосно ги покриваат рацете?', points: 2.1 },
-        { src: 'pictures/picture6.jpg', answer: 'FAKE', hint: 'Дали очите на докторот изгледаат реалистично?', points: 2.1 },
-        { src: 'pictures/picture7.jpg', answer: 'FAKE', hint: 'Дали има природна текстура на крзното?.', points: 2.1 },
-        { src: 'pictures/picture8.jpg', answer: 'REAL', hint: 'Движење.', points: 2.1 },
-        { src: 'pictures/picture9.jpg', answer: 'REAL', hint: 'Погледни ги деталите на дрвјата.', points: 2.1 },
-        { src: 'pictures/picture10.jpg', answer: 'FAKE', hint: 'Погледнете ја кошничката на точакот.', points: 2.1 }
+        { src: '../images/picture1.JPG', answer: 'FAKE', hint: 'Дали очите изгледаат природно?', points: 2.1 },
+        { src: '../images/picture2.jpg', answer: 'REAL', hint: 'Обрати внимание на природните сенки и детали!', points: 2.1 },
+        { src: '../images/picture3.png', answer: 'FAKE', hint: 'Погледни ја врвката од дуксерот на девојката.', points: 2.1 },
+        { src: '../images/picture4.jpg', answer: 'REAL', hint: 'Дали сликата содржи детали? Со кој тип на фотографија се асоцираше оваа карактеристика?', points: 2.1 },
+        { src: '../images/picture5.png', answer: 'FAKE', hint: 'Погледнете ги ракавиците на вработената, дали тие целосно ги покриваат рацете?', points: 2.1 },
+        { src: '../images/picture6.jpg', answer: 'FAKE', hint: 'Дали очите на докторот изгледаат реалистично?', points: 2.1 },
+        { src: '../images/picture7.jpg', answer: 'FAKE', hint: 'Дали има природна текстура на крзното?.', points: 2.1 },
+        { src: '../images/picture8.jpg', answer: 'REAL', hint: 'Движење.', points: 2.1 },
+        { src: '../images/picture9.jpg', answer: 'REAL', hint: 'Погледни ги деталите на дрвјата.', points: 2.1 },
+        { src: '../images/picture10.jpg', answer: 'FAKE', hint: 'Погледнете ја кошничката на точакот.', points: 2.1 }
     ];
     let current = 0;
     let score = 0;
@@ -207,7 +207,7 @@
             finalBox.style.display = 'block';
             setTimeout(() => {
                 sessionStorage.setItem('scoreNivo2', score);
-                window.location.href = 'Galerija.html';
+                window.location.href = 'Gallery.html';
             }, 1500);
         }
     }

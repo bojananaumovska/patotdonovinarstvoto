@@ -8,7 +8,7 @@
     html, body {
       margin: 0; padding: 0; height: 100%; width: 100%;
       font-family: 'Georgia', serif;
-      background: url('pictures/gallery.webp') no-repeat center center fixed;
+      background: url('../images/gallery.webp') no-repeat center center fixed;
       background-size: cover;
       color: #fff;
       overflow: hidden;
@@ -175,11 +175,11 @@
 <div class="container">
   <div class="left-side" id="leftSide">
     <div class="frame-wrapper">
-      <img src="pictures/wood-frame.PNG" alt="Вистински слики" id="frame1" />
+      <img src="../images/wood-frame.PNG" alt="Вистински слики" id="frame1" />
       <div class="frame-label">Вистински слики</div>
     </div>
     <div class="frame-wrapper">
-      <img src="pictures/wood-frame.PNG" alt="Генерирани од ВИ" id="frame2" />
+      <img src="../images/wood-frame.PNG" alt="Генерирани од ВИ" id="frame2" />
       <div class="frame-label">Генерирани од ВИ</div>
     </div>
   </div>
@@ -289,9 +289,9 @@
 
       if(score >= 12) {
         document.querySelectorAll('.drop-text').forEach(el => el.remove());
-        document.getElementById('frame1').src = 'pictures/realpic.JPG';
+        document.getElementById('frame1').src = '../images/realpic.JPG';
         document.getElementById('frame1').alt = 'Вистинска слика';
-        document.getElementById('frame2').src = 'pictures/aipic.JPG';
+        document.getElementById('frame2').src = '../images/aipic.JPG';
         document.getElementById('frame2').alt = 'Слика генерирана од ВИ';
         rightSide.classList.add('hidden');
         backButton.style.display = 'block';
@@ -301,7 +301,7 @@
 
   backButton.addEventListener('click', () => {
     sessionStorage.setItem('scoreNivo1', score.toFixed(2));
-    window.location.href = 'Galerija.html';
+    window.location.href = '../Level 2/Gallery.html';
   });
 </script>
 </body>

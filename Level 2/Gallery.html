@@ -13,7 +13,7 @@
         }
         .library-container {
             position: relative;
-            background: url('pictures/gallery.webp') no-repeat center center/cover;
+            background: url('../images/gallery.webp') no-repeat center center/cover;
             height: 100vh;
             width: 100%;
             display: flex;
@@ -192,17 +192,17 @@
 
     <div class="cards-container">
         <div class="card locked" onclick="window.location.href='GalerijaNivo.html';">
-            <img src="pictures/naturepic1.PNG" alt="Article 4" class="article-img" />
-            <img src="pictures/lock.png" alt="Locked" class="lock-icon" />
+            <img src="../images/naturepic1.PNG" alt="Article 4" class="article-img" />
+            <img src="../images/lock.png" alt="Locked" class="lock-icon" />
             <div class="card-content">
                 <p style="font-size: 15px;">Научи ги карактеристиките на вештачки генерирани и природни фотографии️📸🖼️</p>
                 <p style="font-size: 12px;">(Стави ги соодветните карактеристики во соодветната рамка)</p>
             </div>
         </div>
 
-        <div class="card locked" onclick="window.location.href='GalerijaNivo2.html';">
-            <img src="pictures/12345.jpg" alt="Article 5" class="article-img" />
-            <img src="pictures/lock.png" alt="Locked" class="lock-icon" />
+        <div class="card locked" onclick="window.location.href='../Level 2/GallerySecondGame.html.html';">
+            <img src="../images/12345.jpg" alt="Article 5" class="article-img" />
+            <img src="../images/lock.png" alt="Locked" class="lock-icon" />
             <div class="card-content">
                 <p style="font-size: 15px;">Реши го квизот ️📸🖼️ Природна фотографија или генерирана со вештачка интелигенција?</p>
                 <p style="font-size: 12px;">(Искористи го знаењето кое го стекна и погодувај според карактеристиките)</p>
@@ -218,10 +218,10 @@
 <div id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div id="modal-content">
         <button id="modal-close" aria-label="Close modal">&times;</button>
-        <img src="pictures/gallerymodal.PNG" alt="Modal Image" class="modal-image" />
+        <img src="../images/gallerymodal.PNG" alt="Modal Image" class="modal-image" />
         <div class="dialogue">
             <div class="avatar">
-                <img src="pictures/galerijamen.png" alt="Новинарка" />
+                <img src="../images/galerijamen.png" alt="Новинарка" />
             </div>
             <div class="speech-bubble novinarka" id="modal-title">👋 Здраво! Добредојде во галеријата. Јас сум експерт за фотографии и тука сум да ти помогнам.</div>
         </div>
@@ -237,11 +237,11 @@
     const gender = sessionStorage.getItem('selectedGender');
     const avatarContainer = document.getElementById('avatar-container');
     if (gender === 'female') {
-        avatarContainer.innerHTML = '<img src="pictures/female.png" alt="Женски аватар" />';
+        avatarContainer.innerHTML = '<img src="../images/female.png" alt="Женски аватар" />';
     } else if (gender === 'male') {
-        avatarContainer.innerHTML = '<img src="pictures/male.png" alt="Машки аватар" />';
+        avatarContainer.innerHTML = '<img src="../images/male.png" alt="Машки аватар" />';
     } else {
-        avatarContainer.innerHTML = '<img src="default.png" alt="Стандардна слика" />';
+        avatarContainer.innerHTML = '<img src="../images/default.png" alt="Стандардна слика" />';
     }
 
     let currentScoreNivo1 = parseFloat(sessionStorage.getItem('scoreNivo1')) || 0;
@@ -270,7 +270,7 @@
         if (referrer.includes('index.html')) {
             openModal();
         }
-        if (referrer.includes('GalerijaNivo2.html')) {
+        if (referrer.includes('../Level 2/GallerySecondGame.html')) {
             setTimeout(() => {
                 let currentScoreNivo1 = parseFloat(sessionStorage.getItem('scoreNivo1')) || 0;
                 let currentScoreNivo2 = parseFloat(sessionStorage.getItem('scoreNivo2')) || 0;

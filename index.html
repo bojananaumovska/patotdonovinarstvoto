@@ -19,7 +19,7 @@
       position: relative;
       width: 100vw;
       height: 100vh;
-      background: url("pictures/A9hh8eIgSQWDUDOtDEkiCw.webp") no-repeat center center;
+      background: url("images/A9hh8eIgSQWDUDOtDEkiCw.webp") no-repeat center center;
       background-size: cover;
     }
     .level-button {
@@ -245,16 +245,16 @@
 
 <div id="modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div id="modal-content">
-    <img id="modalpic" src="pictures/modalpic.PNG" alt="Модал слика" style="max-width: 100%; border-radius: 12px; margin-bottom: 15px;" />
+    <img id="modalpic" src="images/modalpic.PNG" alt="Модал слика" style="max-width: 100%; border-radius: 12px; margin-bottom: 15px;" />
     <button id="modal-close" aria-label="Затвори">&times;</button>
     <h2 style="font-size: 12px" id="modalTitle">Избери пол</h2>
     <div id="gender-selection">
       <div class="gender-option" data-gender="male" tabindex="0" role="button" aria-pressed="false">
-        <img src="pictures/male.png" width="50px" height="50px" alt="Машки" />
+        <img src="images/male.png" width="50px" height="50px" alt="Машки" />
         <div class="gender-label">Машки</div>
       </div>
       <div class="gender-option" data-gender="female" tabindex="0" role="button" aria-pressed="false">
-        <img src="pictures/female.png" width="50px" height="50px" alt="Женски" />
+        <img src="images/female.png" width="50px" height="50px" alt="Женски" />
         <div class="gender-label">Женски</div>
       </div>
     </div>
@@ -342,16 +342,16 @@
           case 'level1':
             saveLevelUnlock('level1');
             saveLevelUnlock('level2');
-            window.location.href = 'Market.html';
+            window.location.href = 'Level 1/Market.html';
             break;
           case 'level2':
             saveLevelUnlock('level2');
             saveLevelUnlock('level3');
-            window.location.href = 'Galerija.html';
+            window.location.href = 'Level 2/Gallery.html';
             break;
           case 'level3':
             saveLevelUnlock('level3');
-            window.location.href = 'Biblioteka.html';
+            window.location.href = 'Level 3/Library.html';
             break;
         }
       }
@@ -392,7 +392,7 @@
   function showEndModal() {
     modal.classList.remove('hidden');
     document.getElementById('modalTitle').textContent = "Играта заврши!";
-    document.getElementById('modalpic').src = "pictures/endmodal.PNG";
+    document.getElementById('modalpic').src = "images/endmodal.PNG";
     document.getElementById('gender-selection').style.display = "none";
     startButton.style.display = "none";
   }
