@@ -6,24 +6,24 @@ Step into the shoes of a young journalist and learn to distinguish **facts from 
 
 ---
 
-## 🎯 MISSION
+## MISSION
 Develop **critical thinking** and **media literacy** among young people through **realistic scenarios** and **interactive challenges**.
 
 ---
 
-## 🗂️ GAME LEVELS
+## GAME LEVELS
 
-### 1️⃣ MARKET
+### 1. MARKET
 - Identify **safe vs risky terms**  
 - Challenge: **Fact or Opinion**  
 - Bonus: **Create a strong password**  
 
-### 2️⃣ GALLERY
+### 2. GALLERY
 - Spot **real vs AI-generated images**  
 - Learn **critical observation skills**  
 - Guidance from the in-game **photography expert**  
 
-### 3️⃣ LIBRARY
+### 3. LIBRARY
 - Apply **all learned skills**  
 - Detect **fake articles**, **opinions**, and **unsafe terms**  
 - Test **fast decision-making under time pressure**  
@@ -32,7 +32,7 @@ Develop **critical thinking** and **media literacy** among young people through 
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 Here are some highlights from **Path to Journalism**:
 
